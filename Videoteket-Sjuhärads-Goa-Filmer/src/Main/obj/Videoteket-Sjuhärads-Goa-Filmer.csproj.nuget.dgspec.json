@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj": {}
+    "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj": {}
   },
   "projects": {
-    "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj": {
+    "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj",
+        "projectUniqueName": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj",
         "projectName": "Videoteket-Sjuhärads-Goa-Filmer",
-        "projectPath": "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj",
+        "projectPath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj",
         "packagesPath": "C:\\Users\\TheNo\\.nuget\\packages\\",
-        "outputPath": "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\obj\\",
+        "outputPath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\TheNo\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -43,6 +43,16 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
+          "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.89, )"
+            },
+            "MySql.Data": {
+              "target": "Package",
+              "version": "[26.10.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

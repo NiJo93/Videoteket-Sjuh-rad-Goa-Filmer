@@ -1,12 +1,14 @@
 using System.Data;
 using System.Data.Common;
+using MySql.Data.MySqlClient;
+using Dapper;
 
 public class MovieRepository : DbConnection
 {
     
     public void AddMovie()
     {
-        using IDbConnection connection = GetConnect();
+        using IDbConnection connection =  DbConnection.GetConnect();
 
         Console.WriteLine("Vad heter filmen?");
         string name = Console.ReadLine();
@@ -29,7 +31,7 @@ public class MovieRepository : DbConnection
         }
 
 
-        var sql = @"INSERT INTO Movie (Name, ReleaseDate, IsNew, Rating, CategoryId, MoviePriceId) 
-                VALUES ('{name}', '{dateOnly}', {isNew}, {rating}, {categoryId}, {moviePriceId});";
+        connection.Execute(@"INSERT INTO Movie (Name, ReleaseDate, IsNew, Rating, CategoryId, MoviePriceId) 
+                VALUES (@Name, @ReleaseDate, @IsNew, @Rating, @CategoryId, @MoviePriceId);
     }
 }

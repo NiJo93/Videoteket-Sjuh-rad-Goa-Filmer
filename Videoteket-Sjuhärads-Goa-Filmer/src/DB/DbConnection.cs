@@ -1,3 +1,6 @@
+using System.Data;
+using MySql.Data.MySqlClient;
+namespace DB;
 public abstract class DbConnection
 {
     private readonly string connectionString;
@@ -8,6 +11,6 @@ public abstract class DbConnection
     }
     protected IDbConnection GetConnect()
     {
-        return new MySqlConnect(connectionString);
+        return new MySqlConnection(connectionString);
     }
 }
