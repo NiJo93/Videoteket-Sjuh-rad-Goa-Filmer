@@ -2,22 +2,31 @@ using System.Data;
 using System.Data.Common;
 using MySql.Data.MySqlClient;
 using Dapper;
-
+using CORE;
 public class MovieRepository : DbConnection
 {
     
     public void AddMovie()
     {
-        using IDbConnection connection =  DbConnection.GetConnect();
+        using IDbConnection connection = ;  
 
         Console.WriteLine("Vad heter filmen?");
         string name = Console.ReadLine();
         Console.WriteLine("När kom den ut?");
-        DateOnly dateOnly = new DateOnly(Console.ReadLine());
-        Console.WriteLine("Är filmen ny? true/false");
-        bool isNew = Console.ReadLine();
+        DateTime dateTime = new DateTime(int.Parse(Console.ReadLine()));
+        Console.WriteLine("Är filmen ny? j/n");
+        string input = Console.ReadLine();
+        bool isNew;
+        if(input == "j")
+        {
+            isNew = true;
+        }
+        else
+        {
+            isNew = false;
+        }
         Console.WriteLine("Vad är det för åldersgräns?");
-        int rating = Console.ReadLine();
+        int rating = int.Parse(Console.ReadLine());
         Console.WriteLine("Vilken genre tillhör filmen?");
         int categoryId = int.Parse(Console.ReadLine());
         int moviePriceId;
@@ -31,7 +40,9 @@ public class MovieRepository : DbConnection
         }
 
 
-        connection.Execute(@"INSERT INTO Movie (Name, ReleaseDate, IsNew, Rating, CategoryId, MoviePriceId) 
-                VALUES (@Name, @ReleaseDate, @IsNew, @Rating, @CategoryId, @MoviePriceId);
+        var sql = @"INSERT INTO Movie (Name, ReleaseDate, IsNew, Rating, CategoryId, MoviePriceId) 
+                VALUES (@Name, @ReleaseDate, @IsNew, @Rating, @CategoryId, @MoviePriceId
+                new {Name = }
+                );
     }
 }
