@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj": {}
+    "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj": {}
   },
   "projects": {
-    "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj": {
+    "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj",
+        "projectUniqueName": "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj",
         "projectName": "DB",
-        "projectPath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj",
+        "projectPath": "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj",
         "packagesPath": "C:\\Users\\TheNo\\.nuget\\packages\\",
-        "outputPath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\obj\\",
+        "outputPath": "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\TheNo\\AppData\\Roaming\\NuGet\\NuGet.Config"
