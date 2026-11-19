@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\CORE\\CORE.csproj": {}
+    "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\CORE\\CORE.csproj": {}
   },
   "projects": {
-    "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\CORE\\CORE.csproj": {
+    "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\CORE\\CORE.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\CORE\\CORE.csproj",
+        "projectUniqueName": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\CORE\\CORE.csproj",
         "projectName": "CORE",
-        "projectPath": "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\CORE\\CORE.csproj",
+        "projectPath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\CORE\\CORE.csproj",
         "packagesPath": "C:\\Users\\TheNo\\.nuget\\packages\\",
-        "outputPath": "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\CORE\\obj\\",
+        "outputPath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\CORE\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\TheNo\\AppData\\Roaming\\NuGet\\NuGet.Config"

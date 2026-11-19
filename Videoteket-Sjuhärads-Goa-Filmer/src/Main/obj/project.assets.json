@@ -236,10 +236,21 @@
           "lib/net9.0/ZstdSharp.dll": {}
         }
       },
+      "CORE/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/CORE.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CORE.dll": {}
+        }
+      },
       "DB/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
         "dependencies": {
+          "CORE": "1.0.0",
           "Dapper": "2.1.89",
           "MySql.Data": "26.10.0"
         },
@@ -594,6 +605,11 @@
         "zstdsharp.port.nuspec"
       ]
     },
+    "CORE/1.0.0": {
+      "type": "project",
+      "path": "../CORE/CORE.csproj",
+      "msbuildProject": "../CORE/CORE.csproj"
+    },
     "DB/1.0.0": {
       "type": "project",
       "path": "../DB/DB.csproj",
@@ -613,11 +629,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj",
+      "projectUniqueName": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj",
       "projectName": "Videoteket-Sjuhärads-Goa-Filmer",
-      "projectPath": "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj",
+      "projectPath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj",
       "packagesPath": "C:\\Users\\TheNo\\.nuget\\packages\\",
-      "outputPath": "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\obj\\",
+      "outputPath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\TheNo\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -632,8 +648,8 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj": {
-              "projectPath": "c:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj"
+            "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj": {
+              "projectPath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj"
             }
           }
         }
