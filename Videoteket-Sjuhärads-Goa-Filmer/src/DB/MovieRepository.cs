@@ -2,7 +2,6 @@ using System.Data;
 using MySql.Data.MySqlClient;
 using Dapper;
 using CORE;
-using System.Runtime.ConstrainedExecution;
 
 namespace DB;
 public class MovieRepository : DbConnection
@@ -17,6 +16,5 @@ public class MovieRepository : DbConnection
         connection.Execute(sql, movie);
         movie.Id = connection.QuerySingle<int>("SELECT LAST_INSERT_ID();");
         
-         
     }
 }

@@ -13,12 +13,8 @@ namespace CORE;
         public int Rating { get; set; }
 
         public int CategoryId { get; set; }
-        public Category Category { get; set; } = null!;
 
         public int MoviePriceId { get; set; }
-        public MoviePrice MoviePrice { get; set; } = null!;
-
-        public List<MovieUnit> Units { get; set; } = new();
 
         // Derived instead of stored (was duplicated in the diagram)
         [NotMapped]
