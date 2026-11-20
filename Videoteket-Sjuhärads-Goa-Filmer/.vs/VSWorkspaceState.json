@@ -1,8 +1,10 @@
 {
   "ExpandedNodes": [
     "",
+    "\\SQL query",
     "\\src",
-    "\\src\\DB"
+    "\\src\\DB",
+    "\\src\\UI"
   ],
   "SelectedNode": "\\src\\DB\\MovieRepository.cs",
   "PreviewInSolutionExplorer": false
