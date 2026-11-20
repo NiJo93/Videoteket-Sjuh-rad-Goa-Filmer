@@ -1,8 +1,14 @@
 {
   "version": 2,
+<<<<<<< HEAD
   "dgSpecHash": "ugQj7BVK054=",
   "success": true,
   "projectFilePath": "C:\\Users\\topu_\\source\\repos\\Videoteket-Sjuh-rad-Goa-Filmer\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj",
+=======
+  "dgSpecHash": "4CQsfynMwy0=",
+  "success": true,
+  "projectFilePath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Main\\Videoteket-Sjuhärads-Goa-Filmer.csproj",
+>>>>>>> 81398f35d824854445dd82eda3b200ebbf3f97a3
   "expectedPackageFiles": [
     "C:\\Users\\topu_\\.nuget\\packages\\bouncycastle.cryptography\\2.6.2\\bouncycastle.cryptography.2.6.2.nupkg.sha512",
     "C:\\Users\\topu_\\.nuget\\packages\\dapper\\2.1.89\\dapper.2.1.89.nupkg.sha512",

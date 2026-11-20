@@ -1,5 +1,6 @@
 using System.Data;
 using MySql.Data.MySqlClient;
+
 namespace DB;
 public abstract class DbConnection
 {
@@ -7,7 +8,7 @@ public abstract class DbConnection
 
     public DbConnection()
     {
-        connectionString = File.ReadLines("connectionstring.txt");
+        connectionString = File.ReadLines("connectionstring.txt").First();
     }
     protected IDbConnection GetConnect()
     {

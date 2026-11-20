@@ -235,6 +235,31 @@
         "runtime": {
           "lib/net9.0/ZstdSharp.dll": {}
         }
+      },
+      "CORE/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/CORE.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CORE.dll": {}
+        }
+      },
+      "DB/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "CORE": "1.0.0",
+          "Dapper": "2.1.89",
+          "MySql.Data": "26.10.0"
+        },
+        "compile": {
+          "bin/placeholder/DB.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DB.dll": {}
+        }
       }
     }
   },
@@ -579,10 +604,21 @@
         "zstdsharp.port.0.8.8.nupkg.sha512",
         "zstdsharp.port.nuspec"
       ]
+    },
+    "CORE/1.0.0": {
+      "type": "project",
+      "path": "../CORE/CORE.csproj",
+      "msbuildProject": "../CORE/CORE.csproj"
+    },
+    "DB/1.0.0": {
+      "type": "project",
+      "path": "../DB/DB.csproj",
+      "msbuildProject": "../DB/DB.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
+      "DB >= 1.0.0",
       "Dapper >= 2.1.89",
       "MySql.Data >= 26.10.0"
     ]
@@ -619,7 +655,11 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj": {
+              "projectPath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
