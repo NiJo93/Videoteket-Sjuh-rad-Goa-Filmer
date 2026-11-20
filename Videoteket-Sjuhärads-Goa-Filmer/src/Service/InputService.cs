@@ -2,7 +2,7 @@ using CORE;
 
 namespace Service;
 
-public class inputService
+public class InputService
 {
     public void GetMovieInput(Movie movie)
     {

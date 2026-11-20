@@ -638,6 +638,7 @@
   "projectFileDependencyGroups": {
     "net10.0": [
       "CORE >= 1.0.0",
+      "DB >= 1.0.0",
       "Service >= 1.0.0"
     ]
   },
@@ -668,6 +669,9 @@
           "projectReferences": {
             "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\CORE\\CORE.csproj": {
               "projectPath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\CORE\\CORE.csproj"
+            },
+            "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj": {
+              "projectPath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DB.csproj"
             },
             "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Service\\Service.csproj": {
               "projectPath": "C:\\SUVNET\\Videoteket\\Videoteket-Sjuhärads-Goa-Filmer\\src\\Service\\Service.csproj"

@@ -1,16 +1,15 @@
 using DB;
 using CORE;
-using Service;
 
-namespace service;
+namespace Service;
 
 public class MovieService
 {
     private readonly MovieRepository movieRepo;
-    private readonly inputService input;
+    private readonly InputService input;
     private readonly MovieUnitRepository movieUnitRepo;
 
-    public MovieService(MovieRepository movieRepository, inputService inputservice)
+    public MovieService(MovieRepository movieRepository, InputService inputservice)
     {
         movieRepo = movieRepository;
         input = inputservice;
