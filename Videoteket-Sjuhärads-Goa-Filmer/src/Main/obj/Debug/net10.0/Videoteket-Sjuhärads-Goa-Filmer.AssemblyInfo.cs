@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Videoteket-Sjuhärads-Goa-Filmer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+81398f35d824854445dd82eda3b200ebbf3f97a3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5edee64b90728996d68465a855640a3a69d92cd0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Videoteket-Sjuhärads-Goa-Filmer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Videoteket-Sjuhärads-Goa-Filmer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

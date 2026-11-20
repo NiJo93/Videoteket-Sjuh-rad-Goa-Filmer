@@ -8,13 +8,14 @@ public class UserInterface()
 {
     public void MenuSwitch(Switcher switcher)
     {
-        switcher.StartSwitch();
+        switcher.MenuSwitch();
         switcher.MovieSwitch();
     }
     public void StartMenu()
     {
         Console.WriteLine("Sjuhärads Goa Filmer");
         Console.WriteLine("[1]MovieMenu");
+        Console.WriteLine("[0]Avsluta Programmet");
     }
     public void MovieMenu()
     {
