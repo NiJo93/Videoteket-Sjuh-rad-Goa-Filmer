@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\topu_\\source\\repos\\Videoteket-Sjuh-rad-Goa-Filmer\\Videoteket-Sjuh\u00E4rads-Goa-Filmer\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\topu_\\source\\repos\\Videoteket-Sjuh-rad-Goa-Filmer\\Videoteket-Sjuh\u00E4rads-Goa-Filmer\\src\\Service\\InputService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Service\\InputService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\topu_\\source\\repos\\Videoteket-Sjuh-rad-Goa-Filmer\\Videoteket-Sjuh\u00E4rads-Goa-Filmer\\src\\DB\\CustomerRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\DB\\CustomerRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\topu_\\source\\repos\\Videoteket-Sjuh-rad-Goa-Filmer\\Videoteket-Sjuh\u00E4rads-Goa-Filmer\\src\\Service\\CustomerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Service\\CustomerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\topu_\\source\\repos\\Videoteket-Sjuh-rad-Goa-Filmer\\Videoteket-Sjuh\u00E4rads-Goa-Filmer\\src\\Service\\MovieService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Service\\MovieService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\topu_\\source\\repos\\Videoteket-Sjuh-rad-Goa-Filmer\\Videoteket-Sjuh\u00E4rads-Goa-Filmer\\src\\Service\\InputService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Service\\InputService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\topu_\\source\\repos\\Videoteket-Sjuh-rad-Goa-Filmer\\Videoteket-Sjuh\u00E4rads-Goa-Filmer\\src\\DB\\CustomerRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\DB\\CustomerRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\topu_\\source\\repos\\Videoteket-Sjuh-rad-Goa-Filmer\\Videoteket-Sjuh\u00E4rads-Goa-Filmer\\src\\Service\\MovieService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\Service\\MovieService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\topu_\\source\\repos\\Videoteket-Sjuh-rad-Goa-Filmer\\Videoteket-Sjuh\u00E4rads-Goa-Filmer\\src\\DB\\MovieRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
@@ -59,7 +59,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "InputService.cs",
               "DocumentMoniker": "C:\\Users\\topu_\\source\\repos\\Videoteket-Sjuh-rad-Goa-Filmer\\Videoteket-Sjuh\u00E4rads-Goa-Filmer\\src\\Service\\InputService.cs",
               "RelativeDocumentMoniker": "src\\Service\\InputService.cs",
@@ -72,7 +72,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "MovieService.cs",
               "DocumentMoniker": "C:\\Users\\topu_\\source\\repos\\Videoteket-Sjuh-rad-Goa-Filmer\\Videoteket-Sjuh\u00E4rads-Goa-Filmer\\src\\Service\\MovieService.cs",
               "RelativeDocumentMoniker": "src\\Service\\MovieService.cs",
@@ -80,8 +80,7 @@
               "RelativeToolTip": "src\\Service\\MovieService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T11:50:15.065Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-20T11:50:15.065Z"
             },
             {
               "$type": "Document",
@@ -93,12 +92,11 @@
               "RelativeToolTip": "src\\DB\\MovieUnitRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T11:24:58.467Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-20T11:24:58.467Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "CustomerRepository.cs",
               "DocumentMoniker": "C:\\Users\\topu_\\source\\repos\\Videoteket-Sjuh-rad-Goa-Filmer\\Videoteket-Sjuh\u00E4rads-Goa-Filmer\\src\\DB\\CustomerRepository.cs",
               "RelativeDocumentMoniker": "src\\DB\\CustomerRepository.cs",
@@ -131,8 +129,7 @@
               "RelativeToolTip": "src\\DB\\MovieRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T10:21:48.249Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-18T10:21:48.249Z"
             },
             {
               "$type": "Document",

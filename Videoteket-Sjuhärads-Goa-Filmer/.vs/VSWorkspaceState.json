@@ -4,10 +4,8 @@
     "\\src",
     "\\src\\DB",
     "\\src\\Service",
-    "\\src\\Service\\obj",
-    "\\src\\Service\\obj\\Release\\net10.0\\ref",
     "\\src\\UI"
   ],
-  "SelectedNode": "\\src\\Service\\InputService.cs",
+  "SelectedNode": "\\src\\DB\\CustomerRepository.cs",
   "PreviewInSolutionExplorer": false
 }
