@@ -9,10 +9,11 @@ public class MovieService
     private readonly InputService input;
     private readonly MovieUnitRepository movieUnitRepo;
 
-    public MovieService(MovieRepository movieRepository, InputService inputservice)
+    public MovieService(MovieRepository movieRepository, InputService inputservice, MovieUnitRepository movieUnitRepository)
     {
         movieRepo = movieRepository;
         input = inputservice;
+        movieUnitRepo = movieUnitRepository;
     }
     public void AddMovie()
     {

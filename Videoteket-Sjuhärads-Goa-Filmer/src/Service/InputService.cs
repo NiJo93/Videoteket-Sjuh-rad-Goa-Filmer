@@ -8,20 +8,14 @@ public class InputService
     {
         Console.WriteLine("Vad heter filmen?");
         movie.Name  = Console.ReadLine();
-        Console.WriteLine("När kom den ut?");
+        Console.WriteLine("När kom den ut? Exempel 1977, 05, 27");
         movie.ReleaseDate = DateOnly.Parse(Console.ReadLine());
         Console.WriteLine("Vad är det för åldersgräns?");
         movie.Rating = int.Parse(Console.ReadLine());
-        Console.WriteLine("Vilken genre tillhör filmen?");
+        Console.WriteLine("Vilken genre tillhör filmen?\n [1. Skräck] [2. Komedi] [3. Romantik] [4. Barn] [5. Äventyr] [6. Spänning][7. KriminalDrama]");
         movie.CategoryId = int.Parse(Console.ReadLine());
-        if (movie.IsNew)
-        {
-            movie.CategoryId = 1;
-        }
-        else
-        {
-            movie.CategoryId = 2;
-        }
+        Console.WriteLine("Vad kostar den att hyra ut? [1. 29kr][2. 49kr]");
+        movie.MoviePriceId = int.Parse(Console.ReadLine());
     }
 
     public void GetCustomerInput(Customer customer)

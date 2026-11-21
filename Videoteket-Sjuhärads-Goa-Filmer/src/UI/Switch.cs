@@ -10,13 +10,14 @@ public class Switcher
     private readonly MovieService movieServe;
     private readonly InputService inputServe;
 
-    public Switcher(UserInterface userInterface, MovieRepository movieRepository, MovieService movieService, InputService inputService)
+    public Switcher(UserInterface userInterface, MovieRepository movieRepository, MovieService movieService, InputService inputService, MovieUnitRepository movieUnitRepository)
     {
         ui = userInterface;
         movieRepo = movieRepository;
         movieServe = movieService;
         inputServe = inputService;
     }
+
     public void MenuSwitch()
     {
         bool menu = true;
@@ -28,11 +29,14 @@ public class Switcher
 
             switch (choice)
             {
-                case'1':
+                case 1:
                     MovieSwitch();
                     break;
-                case '2': //Customer 
+                case 2: // Customer
                     MovieSwitch();
+                    break;
+                case 0:
+                    menu = false;
                     break;
                 default:
                     Console.WriteLine("Ej giltigt, var god försök igen");
@@ -40,20 +44,24 @@ public class Switcher
             }
         }
     }
+
     public void MovieSwitch()
     {
         ui.MovieMenu();
         Console.WriteLine("Skriv in ditt menyval 0-3");
 
         int choice = int.Parse(Console.ReadLine());
-        case'1':
-            movieServe.AddMovie();
-            break;
-        case'0'://customer
-            MenuSwitch();
-            break;
-        default:
-            Console.WriteLine("Ej giltigt, var god försök igen");
-            break;
+
+        switch (choice)
+        {
+            case 1:
+                movieServe.AddMovie();
+                break;
+            case 0:
+                return;
+            default:
+                Console.WriteLine("Ej giltigt, var god försök igen");
+                break;
+        }
     }
 }

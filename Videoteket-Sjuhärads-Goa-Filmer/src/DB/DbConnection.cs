@@ -8,7 +8,7 @@ public abstract class DbConnection
 
     public DbConnection()
     {
-        connectionString = File.ReadLines("connectionstring.txt").First();
+        connectionString = File.ReadLines(@"c:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\connectionstring.txt").First();
     }
     protected IDbConnection GetConnect()
     {
