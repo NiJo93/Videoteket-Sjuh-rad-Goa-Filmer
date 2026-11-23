@@ -2,11 +2,11 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Videoteket.Entities
+namespace CORE;
+
+public class MoviePrice
 {
-    public class MoviePrice
-    {
-        public int Id { get; set; }
-        public decimal Price { get; set; }
-    }
+    public int Id { get; set; }
+    public decimal Price { get; set; }
 }
+

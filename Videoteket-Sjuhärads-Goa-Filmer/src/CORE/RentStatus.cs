@@ -2,9 +2,10 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Videoteket.Entities
+namespace CORE;
+public class RentStatus
 {
-    public enum RentStatus
+    public enum ERentStatus
     {
         Active = 0,
         Returned = 1,

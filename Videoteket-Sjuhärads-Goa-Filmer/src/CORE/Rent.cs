@@ -1,7 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+namespace CORE;
 
+<<<<<<< HEAD
 namespace CORE;
 {
     public class Rent
@@ -13,3 +12,12 @@ namespace CORE;
         public List<MovieToRent> Items { get; set;} = new();
     }
 }
+=======
+public class Rent : RentStatus
+{
+    public int Id {get; set;}
+    public int CustomerId {get; set;}
+    public ERentStatus eRentStatus {get; set;} = ERentStatus.Active;
+
+}
+>>>>>>> 00cf1477b5d787226b1c645f36afb1ce491e9bc9
