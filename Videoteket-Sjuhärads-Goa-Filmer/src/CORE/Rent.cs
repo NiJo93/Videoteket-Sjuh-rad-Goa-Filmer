@@ -1,8 +1,6 @@
+
 namespace CORE;
 
-<<<<<<< HEAD
-namespace CORE;
-{
 
 public class Rent : RentStatus
 {
