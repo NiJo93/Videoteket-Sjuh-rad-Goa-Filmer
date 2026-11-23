@@ -2,15 +2,14 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Videoteket.Entities
+namespace CORE;
+
+public class Customer
 {
-    public class Customer
-    {
-        public int Id { get; set; }
-        public string Name { get; set; } = "";
-        public string Email { get; set; } = "";
-        public string PhoneNumber { get; set; } = "";
-        public decimal Debt { get; set; }
-        public List<Rent> Rents { get; set; } = new();
-    }
+    public int Id { get; set; }
+    public string Name { get; set; } = "";
+    public string Email { get; set; } = "";
+    public string PhoneNumber { get; set; } = "";
+    public decimal Debt { get; set; }
+  
 }

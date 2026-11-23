@@ -9,13 +9,16 @@ public class Switcher
     private readonly MovieRepository movieRepo;
     private readonly MovieService movieServe;
     private readonly InputService inputServe;
+    private readonly CustomerService customerServe;//new
 
-    public Switcher(UserInterface userInterface, MovieRepository movieRepository, MovieService movieService, InputService inputService, MovieUnitRepository movieUnitRepository)
+
+    public Switcher(UserInterface userInterface, MovieRepository movieRepository, CustomerService customerService, MovieService movieService, InputService inputService, MovieUnitRepository movieUnitRepository)
     {
         ui = userInterface;
         movieRepo = movieRepository;
         movieServe = movieService;
         inputServe = inputService;
+        customerServe = customerService; //new
     }
 
     public void MenuSwitch()
@@ -56,6 +59,28 @@ public class Switcher
         {
             case 1:
                 movieServe.AddMovie();
+                break;
+            case 0:
+                return;
+            default:
+                Console.WriteLine("Ej giltigt, var god försök igen");
+                break;
+        }
+    }
+
+
+
+    public void CustomerSwitch()
+    {
+        ui.CustomerMenu();
+        Console.WriteLine("Skriv in ditt menyval 0-1");
+
+        int choice = int.Parse(Console.ReadLine());
+
+        switch (choice)
+        {
+            case 1:
+                customerServe.AddCustomer();
                 break;
             case 0:
                 return;

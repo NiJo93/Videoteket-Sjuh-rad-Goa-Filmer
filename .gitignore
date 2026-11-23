@@ -1,0 +1,5 @@
+
+# Visual Studio & .NET build artifacts
+.vs/
+[Bb]in/
+[Oo]bj/

@@ -24,4 +24,11 @@ public class UserInterface()
         Console.WriteLine("[2]List All Movies");
         Console.WriteLine("[0]Gå Tillbaka Till Huvudmenyn");
     }
+
+    public void CustomerMenu()
+    {
+        Console.WriteLine("Sjuhärads Goa Filmer");
+        Console.WriteLine("[1]Add New Customer");
+        Console.WriteLine("[0]Gå Tillbaka Till Huvudmenyn");
+    }
 }
