@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Text;
 
 namespace CORE;
-public class RentStatus()
+public class RentStatus
 {
     public enum ERentStatus
     {

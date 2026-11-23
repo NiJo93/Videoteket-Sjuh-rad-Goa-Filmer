@@ -4,7 +4,7 @@ using System.Text;
 
 namespace CORE;
 
-public class MovieToRent()
+public class MovieToRent
 {
     public int RentId { get; set; }
 
