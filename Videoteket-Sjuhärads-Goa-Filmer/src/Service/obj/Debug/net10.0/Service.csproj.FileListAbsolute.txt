@@ -16,3 +16,6 @@ C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\Service\obj\Debug\net1
 C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\Service\obj\Debug\net10.0\refint\Service.dll
 C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\Service\obj\Debug\net10.0\Service.pdb
 C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\Service\obj\Debug\net10.0\ref\Service.dll
+C:\Users\topu_\source\repos\Videoteket-Sjuh-rad-Goa-Filmer\Videoteket-Sjuhärads-Goa-Filmer\src\Service\obj\Debug\net10.0\Service.dll
+C:\Users\topu_\source\repos\Videoteket-Sjuh-rad-Goa-Filmer\Videoteket-Sjuhärads-Goa-Filmer\src\Service\obj\Debug\net10.0\refint\Service.dll
+C:\Users\topu_\source\repos\Videoteket-Sjuh-rad-Goa-Filmer\Videoteket-Sjuhärads-Goa-Filmer\src\Service\obj\Debug\net10.0\Service.pdb

@@ -4,7 +4,6 @@ namespace CORE;
 namespace CORE;
 {
 
-=======
 public class Rent : RentStatus
 {
     public int Id {get; set;}
@@ -12,4 +11,4 @@ public class Rent : RentStatus
     public ERentStatus eRentStatus {get; set;} = ERentStatus.Active;
 
 }
->>>>>>> 00cf1477b5d787226b1c645f36afb1ce491e9bc9
+

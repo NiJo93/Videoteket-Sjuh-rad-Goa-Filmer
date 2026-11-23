@@ -36,7 +36,7 @@ public class Switcher
                     MovieSwitch();
                     break;
                 case 2: // Customer
-                    MovieSwitch();
+                    CustomerSwitch();
                     break;
                 case 0:
                     menu = false;
