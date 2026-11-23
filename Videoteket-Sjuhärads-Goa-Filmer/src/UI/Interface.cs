@@ -15,7 +15,9 @@ public class UserInterface()
     {
         Console.WriteLine("Sjuhärads Goa Filmer");
         Console.WriteLine("[1]MovieMenu");
+        Console.WriteLine("[2]CustomerMenu");
         Console.WriteLine("[0]Avsluta Programmet");
+       
     }
     public void MovieMenu()
     {
