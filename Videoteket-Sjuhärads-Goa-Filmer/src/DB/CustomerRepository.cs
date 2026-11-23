@@ -13,7 +13,7 @@ public class CustomerRepository : DbConnection
     {
         using IDbConnection connection = GetConnect();
 
-        var sql = @"INSERT INTO Customers (Name, Email, PhoneNumber)
+        var sql = @"INSERT INTO Customer (Name, Email, PhoneNumber)
                     VALUES (@Name, @Email, @PhoneNumber);";
         connection.Execute(sql, customer);
         customer.Id = (int)connection.QuerySingle<long>("SELECT last_insert_rowid();");
