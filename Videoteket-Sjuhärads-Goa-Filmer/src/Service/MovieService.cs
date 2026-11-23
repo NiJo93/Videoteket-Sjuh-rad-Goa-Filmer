@@ -30,4 +30,14 @@ public class MovieService
             Console.WriteLine($"{v.Id} {v.Name} {v.CategoryId} {v.MoviePriceId} {v.Rating}");
         }
     }
+    public void ListAvailableMovies()
+    {
+        IEnumerable<Movie> availableMovies = movieRepo.getAvailableMovies();
+        foreach(var v in availableMovies)
+        {
+            Console.WriteLine($"Id[{v.Id}] {v.Name}");
+        }
+    }
+    
+    
 }

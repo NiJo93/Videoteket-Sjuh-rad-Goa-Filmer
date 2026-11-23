@@ -34,4 +34,20 @@ public class MovieUnitRepository : DbConnection
         int randomCode = Random.Shared.Next(10000, 100000);
         return randomCode;
     }
+    public MovieUnit GetUnitCode(Movie movie)
+    {
+        using IDbConnection connection = GetConnect();
+
+        var sql = "SELECT * FROM MovieUnit JOIN Movie ON Movie.Id = MovieUnit.MovieId WHERE IsAvailable = 1 AND Movie.Id = @MovieId LIMIT 1";
+
+        return connection.QuerySingle<MovieUnit>(sql, new {MovieId = movie.Id});
+    }
+    public void MakeUnavailable(MovieUnit movieUnit)
+    {
+        using IDbConnection connection = GetConnect();
+
+        var sql = "UPDATE MovieUnit SET IsAvailable = FALSE WHERE UnitCode = @UnitCode";
+
+        connection.Execute(sql, new {UnitCode = movieUnit.UnitCode});
+    }
 }

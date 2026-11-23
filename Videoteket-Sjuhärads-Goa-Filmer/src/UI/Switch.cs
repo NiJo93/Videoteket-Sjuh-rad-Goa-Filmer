@@ -10,15 +10,21 @@ public class Switcher
     private readonly MovieService movieServe;
     private readonly InputService inputServe;
     private readonly CustomerService customerServe;//new
+    private readonly RentService rentServe;
+    private readonly RentRepository rentRepo;
+    private readonly MovieToRentRepository movieToRentRepo;
 
 
-    public Switcher(UserInterface userInterface, MovieRepository movieRepository, CustomerService customerService, MovieService movieService, InputService inputService, MovieUnitRepository movieUnitRepository)
+    public Switcher(UserInterface userInterface, MovieRepository movieRepository, CustomerService customerService, MovieService movieService, InputService inputService, MovieUnitRepository movieUnitRepository, RentService rentService, RentRepository rentRepository, MovieToRentRepository movieToRentRepository)
     {
         ui = userInterface;
         movieRepo = movieRepository;
         movieServe = movieService;
         inputServe = inputService;
         customerServe = customerService; //new
+        rentServe = rentService;
+        rentRepo = rentRepository;
+        movieToRentRepo = movieToRentRepository;
     }
 
     public void MenuSwitch()
@@ -37,6 +43,9 @@ public class Switcher
                     break;
                 case 2: // Customer
                     CustomerSwitch();
+                    break;
+                case 3:
+                    RentSwitch();
                     break;
                 case 0:
                     menu = false;
@@ -64,7 +73,7 @@ public class Switcher
                 movieServe.ListMovies();
                 break;
             case 0:
-                return;
+                break;
             default:
                 Console.WriteLine("Ej giltigt, var god försök igen");
                 break;
@@ -86,9 +95,27 @@ public class Switcher
                 customerServe.AddCustomer();
                 break;
             case 0:
-                return;
+                break;
             default:
                 Console.WriteLine("Ej giltigt, var god försök igen");
+                break;
+        }
+    }
+    public void RentSwitch()
+    {
+        ui.RentMenu();
+        Console.WriteLine("Skriv in ditt menyval 0-1");
+        int choice = int.Parse(Console.ReadLine());
+
+        switch (choice)
+        {
+            case 1:
+                rentServe.NewRent();
+                break;
+            case 0:
+                break;
+            default:
+                Console.WriteLine("Ogiltigt Alternativ!");
                 break;
         }
     }

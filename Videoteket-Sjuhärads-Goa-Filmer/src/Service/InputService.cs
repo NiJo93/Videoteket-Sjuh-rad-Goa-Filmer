@@ -29,4 +29,13 @@ public class InputService
         Console.Write("Phone number: ");
         customer.PhoneNumber = (Console.ReadLine() ?? "").Trim();
     }
+    public int GetRentInput(Rent rent)
+    {
+        Console.WriteLine("Vad är ditt medlemsID?");
+        rent.CustomerId = int.Parse(Console.ReadLine());
+        Console.WriteLine("Hur många filmer vill du hyra?");
+        int hyra = int.Parse(Console.ReadLine());
+
+        return hyra;
+    }
 }

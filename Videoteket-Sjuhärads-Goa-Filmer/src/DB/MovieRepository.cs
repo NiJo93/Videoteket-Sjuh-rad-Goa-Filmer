@@ -26,4 +26,23 @@ public class MovieRepository : DbConnection
 
         return movies;
     }
+    public IEnumerable<Movie> getAvailableMovies()
+    {
+        using IDbConnection connection = GetConnect();
+
+        var sql = "SELECT * FROM Movie JOIN MovieUnit On MovieUnit.MovieId = Movie.Id GROUP BY Movie.Id HAVING SUM(MovieUnit.IsAvailable > 0)";
+        IEnumerable<Movie> movies = connection.Query<Movie>(sql);
+
+        return movies;
+    }
+    public Movie GetMovieById(int Id)
+    {
+        using IDbConnection connection = GetConnect();
+
+        var sql = "SELECT * FROM Movie WHERE Id = @Id";
+
+        Movie movie = connection.QuerySingle<Movie>(sql, new {Id = Id});
+
+        return movie;
+    }
 }
