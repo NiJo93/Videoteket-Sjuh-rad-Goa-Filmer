@@ -22,4 +22,12 @@ public class MovieService
         movieRepo.AddMovie(newMovie);
         movieUnitRepo.AddMovieUnit(newMovie);
     }
+    public void ListMovies()
+    {
+        IEnumerable<Movie> movieList = movieRepo.getMovies();
+        foreach(var v in movieList)
+        {
+            Console.WriteLine($"{v.Id} {v.Name} {v.CategoryId} {v.MoviePriceId} {v.Rating}");
+        }
+    }
 }

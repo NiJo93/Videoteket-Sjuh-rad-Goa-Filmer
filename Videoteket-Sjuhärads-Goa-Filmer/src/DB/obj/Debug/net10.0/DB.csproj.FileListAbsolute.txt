@@ -1,0 +1,16 @@
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\bin\Debug\net10.0\DB.deps.json
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\bin\Debug\net10.0\DB.dll
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\bin\Debug\net10.0\DB.pdb
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\bin\Debug\net10.0\CORE.dll
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\bin\Debug\net10.0\CORE.pdb
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\obj\Debug\net10.0\DB.csproj.AssemblyReference.cache
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\obj\Debug\net10.0\DB.GeneratedMSBuildEditorConfig.editorconfig
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\obj\Debug\net10.0\DB.AssemblyInfoInputs.cache
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\obj\Debug\net10.0\DB.AssemblyInfo.cs
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\obj\Debug\net10.0\DB.csproj.CoreCompileInputs.cache
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\obj\Debug\net10.0\DB.sourcelink.json
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\obj\Debug\net10.0\DB.csproj.Up2Date
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\obj\Debug\net10.0\DB.dll
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\obj\Debug\net10.0\refint\DB.dll
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\obj\Debug\net10.0\DB.pdb
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\DB\obj\Debug\net10.0\ref\DB.dll

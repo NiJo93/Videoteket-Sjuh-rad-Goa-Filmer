@@ -57,6 +57,9 @@ public class Switcher
             case 1:
                 movieServe.AddMovie();
                 break;
+            case 2:
+                movieServe.ListMovies();
+                break;
             case 0:
                 return;
             default:

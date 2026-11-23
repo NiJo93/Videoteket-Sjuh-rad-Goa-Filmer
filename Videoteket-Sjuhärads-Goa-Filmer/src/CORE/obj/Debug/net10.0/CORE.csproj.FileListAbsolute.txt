@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 C:\Users\topu_\source\repos\Videoteket-Sjuh-rad-Goa-Filmer\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\bin\Debug\net10.0\CORE.deps.json
 C:\Users\topu_\source\repos\Videoteket-Sjuh-rad-Goa-Filmer\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\bin\Debug\net10.0\CORE.dll
 C:\Users\topu_\source\repos\Videoteket-Sjuh-rad-Goa-Filmer\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\bin\Debug\net10.0\CORE.pdb
@@ -10,3 +11,17 @@ C:\Users\topu_\source\repos\Videoteket-Sjuh-rad-Goa-Filmer\Videoteket-Sjuhärads
 C:\Users\topu_\source\repos\Videoteket-Sjuh-rad-Goa-Filmer\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\obj\Debug\net10.0\refint\CORE.dll
 C:\Users\topu_\source\repos\Videoteket-Sjuh-rad-Goa-Filmer\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\obj\Debug\net10.0\CORE.pdb
 C:\Users\topu_\source\repos\Videoteket-Sjuh-rad-Goa-Filmer\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\obj\Debug\net10.0\ref\CORE.dll
+=======
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\bin\Debug\net10.0\CORE.deps.json
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\bin\Debug\net10.0\CORE.dll
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\bin\Debug\net10.0\CORE.pdb
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\obj\Debug\net10.0\CORE.GeneratedMSBuildEditorConfig.editorconfig
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\obj\Debug\net10.0\CORE.AssemblyInfoInputs.cache
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\obj\Debug\net10.0\CORE.AssemblyInfo.cs
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\obj\Debug\net10.0\CORE.csproj.CoreCompileInputs.cache
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\obj\Debug\net10.0\CORE.sourcelink.json
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\obj\Debug\net10.0\CORE.dll
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\obj\Debug\net10.0\refint\CORE.dll
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\obj\Debug\net10.0\CORE.pdb
+C:\SUVNET\Videoteket\Videoteket-Sjuhärads-Goa-Filmer\src\CORE\obj\Debug\net10.0\ref\CORE.dll
+>>>>>>> 427d7f9 (update)
