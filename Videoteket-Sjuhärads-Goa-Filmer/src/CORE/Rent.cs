@@ -1,7 +1,6 @@
 
 namespace CORE;
 
-
 public class Rent : RentStatus
 {
     public int Id {get; set;}
