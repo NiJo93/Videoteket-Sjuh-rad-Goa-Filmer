@@ -17,4 +17,13 @@ public class MovieRepository : DbConnection
         movie.Id = connection.QuerySingle<int>("SELECT LAST_INSERT_ID();");
         
     }
+    public IEnumerable<Movie> getMovies()
+    {
+        using IDbConnection connection = GetConnect();
+
+        var sql = "SELECT * FROM Movie";
+        List<Movie> movies = connection.Query<Movie>(sql).ToList();
+
+        return movies;
+    }
 }
