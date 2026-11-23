@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Videoteket.Entities
+namespace CORE;
 {
     public class Rent
     {
@@ -10,6 +10,6 @@ namespace Videoteket.Entities
         public int CustomerId {  get; set; }
         public Customer Customer { get; set; } = null;
         public RentStatus Status { get; set; } = RentStatus.Active;
-        public List<MovieToRent> Items { get; set; } = new();
+        public List<MovieToRent> Items { get; set;} = new();
     }
 }

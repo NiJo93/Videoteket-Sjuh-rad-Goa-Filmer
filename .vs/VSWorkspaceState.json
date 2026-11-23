@@ -1,6 +1,10 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\Videoteket-Sjuhärads-Goa-Filmer",
+    "\\Videoteket-Sjuhärads-Goa-Filmer\\src",
+    "\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB"
   ],
+  "SelectedNode": "\\Videoteket-Sjuhärads-Goa-Filmer\\src\\DB\\DbConnection.cs",
   "PreviewInSolutionExplorer": false
 }
